@@ -1,0 +1,17 @@
+[
+  {
+    "match": "ET SCAN",
+    "action": "log",
+    "risk": "low"
+  },
+  {
+    "match": "Nmap",
+    "action": "alert",
+    "risk": "medium"
+  },
+  {
+    "match": "Exploit",
+    "action": "manual_approval",
+    "risk": "high"
+  }
+]
